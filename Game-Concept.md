@@ -24,5 +24,8 @@ Havok saw this as his opportunity to finally prove himself, his unique flying te
 * hearts(health bars):The bird has six hearts in total, if the birds hits a trap it loses 2 hearts, if the bird hits a pole dies.(health indicator bar at the top of the screen)
 
 **Collectibles:**
-* Egg fragments bird has to collect a total of 10 Eggs 
+* Egg fragments bird has to collect a total of 10 Eggs shards to steal back the golden egg and win the game, a tally will be the screen to show the player how many shards have been collected (a winning title screen will be shown when this done)
+* energy food: energy food randomly spawns for the bird to use during the gameplay to sustains it's health
  
+**Opposition:**
+* Heavy rain:the rain plays as the opposition(random intervals)
