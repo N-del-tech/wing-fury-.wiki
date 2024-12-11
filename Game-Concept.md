@@ -6,11 +6,20 @@
 * in flappy bird, the game is endlessly running to see how far the bird can travel without hitting any green pipes we wanted to make this the base of our game except with the objective that once all the missing places of the Golden Egg is collected, the player win and the game stops.
 
 **assets:**
-* HavoK(bird):Influenced by Red from angry birds instead of having a short temper and flightless, Havok can fly, and fury comes being misunderstood and mistreated. 
+* HavoK(bird):Influenced by Red from angry birds instead of having a short temper and flightless, Havok can fly, and fury comes being misunderstood and mistreated.
+
+<img width="1293" alt="Screenshot 2024-12-11 at 20 31 29" src="https://github.com/user-attachments/assets/8d375289-6c76-4458-8e75-85e40314fbf5" />
+
+# Game introduction 
+**storyline:**
+Havok is a furious bird who lives in a joy-filled bustling bird kingdom high  in the clouds.Unlike the others who matured into be masters in graceful gliding and flight coordination.Havok was always too fast, too chaotic, and often crashed into everything. Infuriated with his inability and the constant name-calling from the fellow birds, he chose to live a life of isolation.
+
+one day however, the peace in the bird kingdom was disrupted by a gang if sky thieves called the hurricane hawks they stole the flock's most precious treasure: The Golden Egg, a magical relic said to hold the secret of eternal flight. with this gone and hidden in the skies,Mayhem broke loose, the flock's ability to fly skilfully began to falter.
+
+Havok saw this as his opportunity to finally prove himself, his unique flying technique made him the only bird suitable to navigate the unpredictable skies full of traps set by the hurricane hawks. so armed with courage and determination, Havok set of for a sky adventure to retrieve kingdom's prized treasure and to show everyone that even the most unpredictable can become a hero.
 
 
 
 
 
-
-
+ 
