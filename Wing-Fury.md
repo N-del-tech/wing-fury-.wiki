@@ -1,5 +1,6 @@
 # Game introduction 
 **Storyline:**
+
 Havok is a furious bird who lives in a joy-filled kingdom high in the clouds. Unlike the others who matured into be masters in graceful gliding and flight coordination. Havok was always too fast, too chaotic, and often crashed into everything. Infuriated with his inability and the constant name-calling from the fellow birds, he chose to live a life of isolation. 
 
 One day however, the peace in the bird kingdom was disrupted by a gang of sky thieves called the Hurricane Hawks. They stole the flock's most precious treasure: The Golden Egg, a magical relic said to hold the secret of eternal flight. But with this stolen and hidden in the skies, mayhem broke loose and the flock's ability to fly skillfully began to falter.
