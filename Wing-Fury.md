@@ -23,7 +23,7 @@ To complete the game, the player must navigate the bird through various pole obs
 **Bird inspiration:**
 * Havok (main character): Influenced by Red from angry birds but instead of having a short temper and being flightless, Havok can fly and his fury comes from being misunderstood and mistreated.
 
-# Game Requirements 
+# Game Requirements (update before submission)
 **Character attributes:**
 * Energy: The bird uses energy for flap strength, during gameplay the energy will gradually deplete. However, it will increase if energy food is eaten (the energy bar indicates how much energy is left).
 
@@ -39,7 +39,7 @@ To complete the game, the player must navigate the bird through various pole obs
 
 * Feathers: Randomly placed feathers by Hurricane Hawks as an obstacle.
 
-# Game Features
+# Game Features (update before submission)
 * INSERT HERE
 
 
@@ -55,4 +55,6 @@ To complete the game, the player must navigate the bird through various pole obs
 ![image](https://github.com/user-attachments/assets/85072a15-74d6-47de-bf8e-70f87fb3d765)
 
 
-# Testing screenshots
+# Testing 
+
+* (insert screenshots)
