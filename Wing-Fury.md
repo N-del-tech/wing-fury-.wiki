@@ -15,9 +15,9 @@ Havok saw this as his opportunity to finally prove himself, his unique flying te
 * In angry birds they have eggs stolen by pigs, a group of flightless birds try to retrieve them back from their opposition in a ground battle by using their individual powers for advantage. 
 * In Wing Fury, our main character Havok has a flighted journey through the sky to retrieve The Kingdom's Golden Egg from The Hurricane Hawks (another bird species).
 
-**flappy bird:** 
+**Flappy bird:** 
 * In flappy bird, the game is endlessly running to see how far the bird can travel without hitting any green pipes. 
-* We wanted to make this the base of our game except with the altered objective that once all the missing pieces of the Golden Egg is collected, the player wins and the game is over.
+* We wanted to make this the base of our game except with the altered objective that once all the missing pieces of The Golden Egg is collected, the player wins and the game is over.
 
 **Bird inspiration:**
 * Havok (main character): Influenced by Red from angry birds but instead of having a short temper and being flightless, Havok can fly and his fury comes from being misunderstood and mistreated.
