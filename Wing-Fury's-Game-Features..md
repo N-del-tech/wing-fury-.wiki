@@ -8,3 +8,4 @@ Game features:
 - Traps; when bird hits trap it will lose 2 Hearts. when bird hits a pole it dies.
 - Egg Fragments; this helps player achieve game objective.
 - Energy food (spawns randomly to help maintain health).
+- Rain (random intervals rain will appear to increase game difficulty).
