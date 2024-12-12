@@ -41,13 +41,13 @@ To complete the game, the player must navigate the bird through various pole obs
 
 # Features (update before submission)
 
-*Sound: to amplify the rain effect and to indicate that the bird had gone through the poles.
+* Sound: to amplify the rain effect and to indicate that the bird had gone through the poles.
 
-*Pole count: placed at the top of the screen, the number increases as the bird goes through each pole.
+* Pole count: placed at the top of the screen, the number increases as the bird goes through each pole.
 
-*Health bar: to indicate how many hearts the bird has left.
+* Health bar: to indicate how many hearts the bird has left.
 
-*Energy bar: to indicate how much energy the bird has left.
+* Energy bar: to indicate how much energy the bird has left.
 
 # Level design ideas
 **All Sprite designs**
