@@ -1,34 +1,49 @@
-# Wing Fury's 
-
-
 # Game introduction 
-**storyline:**
-Havok is a furious bird who lives in a joy-filled bustling bird kingdom high  in the clouds.Unlike the others who matured into be masters in graceful gliding and flight coordination.Havok was always too fast, too chaotic, and often crashed into everything. Infuriated with his inability and the constant name-calling from the fellow birds, he chose to live a life of isolation.
+**Storyline:**
+Havok is a furious bird who lives in a joy-filled kingdom high in the clouds. Unlike the others who matured into be masters in graceful gliding and flight coordination. Havok was always too fast, too chaotic, and often crashed into everything. Infuriated with his inability and the constant name-calling from the fellow birds, he chose to live a life of isolation. 
 
-one day however, the peace in the bird kingdom was disrupted by a gang if sky thieves called the hurricane hawks they stole the flock's most precious treasure: The Golden Egg, a magical relic said to hold the secret of eternal flight. with this gone and hidden in the skies,Mayhem broke loose, the flock's ability to fly skilfully began to falter.
+One day however, the peace in the bird kingdom was disrupted by a gang of sky thieves called the Hurricane Hawks. They stole the flock's most precious treasure: The Golden Egg, a magical relic said to hold the secret of eternal flight. But with this stolen and hidden in the skies, mayhem broke loose and the flock's ability to fly skillfully began to falter.
 
-Havok saw this as his opportunity to finally prove himself, his unique flying technique made him the only bird suitable to navigate the unpredictable skies full of traps set by the hurricane hawks. so armed with courage and determination, Havok set of for a sky adventure to retrieve kingdom's prized treasure and to show everyone that even the most unpredictable can become a hero.
+Havok saw this as his opportunity to finally prove himself, his unique flying technique made him the only bird suitable to navigate the unpredictable skies full of traps set by the Hurricane Hawks. So with determination, Havok set of for a sky adventure to retrieve kingdom's prized treasure and to show everyone that even the most unpredictable can become a hero.
 
-# Game and Level design ideas
-**Angry bird:**
-* In angry birds they have eggs stolen by pigs ,a group of flightless birds try to retrieve them from the opposition in a ground battle by using their individual powers for advantage. in Wing Fury, our main character HavoK has a flighted journey through the sky retrieve the Golden Egg from The Hurricane Hawks(another bird species)
+**Concept objective:**
+* To complete the game, the player must navigate the bird through various pole obstacles while maintaining it's energy, collecting egg shards, and avoiding traps. The bird should all egg shards scattered around the sky to finally steal back The Golden Egg from the Hurricane Hawks.
+
+# Game concept and Level design ideas
+**Angry birds:**
+* In angry birds they have eggs stolen by pigs, a group of flightless birds try to retrieve them back from their opposition in a ground battle by using their individual powers for advantage. 
+* In Wing Fury, our main character Havok has a flighted journey through the sky to retrieve The Kingdom's Golden Egg from The Hurricane Hawks (another bird species).
 
 **flappy bird:** 
-* in flappy bird, the game is endlessly running to see how far the bird can travel without hitting any green pipes we wanted to make this the base of our game except with the objective that once all the missing places of the Golden Egg is collected, the player win and the game stops.
+* In flappy bird, the game is endlessly running to see how far the bird can travel without hitting any green pipes. 
+* We wanted to make this the base of our game except with the altered objective that once all the missing pieces of the Golden Egg is collected, the player wins and the game is over.
 
-**assets:**
-* HavoK(bird):Influenced by Red from angry birds instead of having a short temper and flightless, Havok can fly, and fury comes being misunderstood and mistreated.
+**Bird inspiration:**
+* Havok (main character): Influenced by Red from angry birds but instead of having a short temper and being flightless, Havok can fly and his fury comes from being misunderstood and mistreated.
 
+
+# Level design ideas
+**All Sprites**
+
+
+**Level design development**
+
+* First design *
 <img width="1293" alt="Screenshot 2024-12-11 at 20 31 29" src="https://github.com/user-attachments/assets/8d375289-6c76-4458-8e75-85e40314fbf5" />
+
 
 # Game Requirements 
 **Character attributes:**
-* Energy The bird uses energy for flap strength, during gameplay energy gradually depletes and increases if energy food is eaten(The energy bar indicates how much energy is left)
-* hearts(health bars):The bird has six hearts in total, if the birds hits a trap it loses 2 hearts, if the bird hits a pole dies.(health indicator bar at the top of the screen)
+* Energy: The bird uses energy for flap strength, during gameplay the energy will gradually deplete. However, it will increase if energy food is eaten (the energy bar indicates how much energy is left).
+
+* Hearts (health bar): The bird has six hearts in total, if the bird hits a trap it will lose 2 hearts, if the bird hits a pole it will die (health indicator bar at the top of the screen).
 
 **Collectibles:**
-* Egg fragments bird has to collect a total of 10 Eggs shards to steal back the golden egg and win the game, a tally will be the screen to show the player how many shards have been collected (a winning title screen will be shown when this done)
-* energy food: energy food randomly spawns for the bird to use during the gameplay to sustains it's health
+* Egg shards: The bird has to collect a total of 10 Eggs shards to steal back the golden egg and win the game, a tally will be shown on the screen for the player to see how many shards have been collected (a winning title screen will be shown when this is completed). 
+
+* Energy food: The energy food randomly spawns through poles for the bird to use during the gameplay to sustain it's health.
  
 **Opposition:**
-* Heavy rain:the rain plays as the opposition(random intervals)
+* Heavy rain: When the rain interval starts, it'll affect the bird's ability to fly (gravity scale/flap strength).
+
+*Feathers: Randomly placed feathers by Hurricane Hawks as an obstacle.
