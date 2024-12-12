@@ -8,7 +8,7 @@ One day however, the peace in the bird kingdom was disrupted by a gang of sky th
 Havok saw this as his opportunity to finally prove himself, his unique flying technique made him the only bird suitable to navigate the unpredictable skies full of traps set by the Hurricane Hawks. So with determination, Havok set of for a sky adventure to retrieve kingdom's prized treasure and to show everyone that even the most unpredictable can become a hero.
 
 **Concept objective:**
-* To complete the game, the player must navigate the bird through various pole obstacles while maintaining it's energy, collecting egg shards, and avoiding traps. The bird should all egg shards scattered around the sky to finally steal back The Golden Egg from the Hurricane Hawks.
+* To complete the game, the player must navigate the bird through various pole obstacles while maintaining it's energy, collecting egg shards, and avoiding traps. The bird should collect all egg shards scattered around the sky to finally steal back The Golden Egg from the Hurricane Hawks.
 
 # Game concept and Level design ideas
 **Angry birds:**
