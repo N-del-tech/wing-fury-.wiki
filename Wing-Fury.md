@@ -25,11 +25,11 @@ Havok saw this as his opportunity to finally prove himself, his unique flying te
 
 # Level design ideas
 **All Sprites**
-
+* INSERT HERE
 
 **Level design development**
 
-* First design *
+* First design 
 <img width="1293" alt="Screenshot 2024-12-11 at 20 31 29" src="https://github.com/user-attachments/assets/8d375289-6c76-4458-8e75-85e40314fbf5" />
 
 
