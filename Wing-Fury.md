@@ -53,3 +53,6 @@ To complete the game, the player must navigate the bird through various pole obs
 * **First design** 
 
 ![image](https://github.com/user-attachments/assets/85072a15-74d6-47de-bf8e-70f87fb3d765)
+
+
+# Testing screenshots
