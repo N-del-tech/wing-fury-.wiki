@@ -10,7 +10,7 @@ Havok saw this as his opportunity to finally prove himself, his unique flying te
 **Game objective:**
 * To complete the game, the player must navigate the bird through various pole obstacles while maintaining it's energy, collecting egg shards, and avoiding traps. The bird should collect all egg shards scattered around the sky to finally steal back The Golden Egg from the Hurricane Hawks.
 
-# Game concept and Level design ideas
+# Game concept ideas
 **Angry birds:**
 * In angry birds they have eggs stolen by pigs, a group of flightless birds try to retrieve them back from their opposition in a ground battle by using their individual powers for advantage. 
 * In Wing Fury, our main character Havok has a flighted journey through the sky to retrieve The Kingdom's Golden Egg from The Hurricane Hawks (another bird species).
