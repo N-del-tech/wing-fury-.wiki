@@ -5,7 +5,7 @@ Havok is a furious bird who lives in a joy-filled kingdom high in the clouds. Un
 
 One day however, the peace in the bird kingdom was disrupted by a gang of sky thieves called the Hurricane Hawks. They stole the flock's most precious treasure: The Golden Egg, a magical relic said to hold the secret of eternal flight. But with this stolen and hidden in the skies, mayhem broke loose and the flock's ability to fly skillfully began to falter.
 
-Havok saw this as his opportunity to finally prove himself, his unique flying technique made him the only bird suitable to navigate the unpredictable skies full of traps set by the Hurricane Hawks. So with determination, Havok set of for a sky adventure to retrieve kingdom's prized treasure and to show everyone that even the most unpredictable can become a hero.
+Havok saw this as his opportunity to finally prove himself, his unique flying technique made him the only bird suitable to navigate the unpredictable skies full of traps set by the Hurricane Hawks. So with determination, Havok sets of for a sky adventure to retrieve The kingdom's prized treasure and to show everyone that even the most unpredictable can become a hero.
 
 **Concept objective:**
 * To complete the game, the player must navigate the bird through various pole obstacles while maintaining it's energy, collecting egg shards, and avoiding traps. The bird should collect all egg shards scattered around the sky to finally steal back The Golden Egg from the Hurricane Hawks.
