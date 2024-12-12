@@ -24,14 +24,16 @@ Havok saw this as his opportunity to finally prove himself, his unique flying te
 
 
 # Level design ideas
-**All Sprites**
+**All Sprite designs**
 * INSERT HERE
 
 **Level design development**
 
-* First design 
-<img width="1293" alt="Screenshot 2024-12-11 at 20 31 29" src="https://github.com/user-attachments/assets/8d375289-6c76-4458-8e75-85e40314fbf5" />
-![image](https://github.com/user-attachments/assets/cb2bc59a-6d81-4b93-a531-49142a77913c)
+* **First design** 
+
+![image](https://github.com/user-attachments/assets/85072a15-74d6-47de-bf8e-70f87fb3d765)
+
+
 
 
 # Game Requirements 
@@ -48,4 +50,4 @@ Havok saw this as his opportunity to finally prove himself, his unique flying te
 **Opposition:**
 * Heavy rain: When the rain interval starts, it'll affect the bird's ability to fly (gravity scale/flap strength).
 
-*Feathers: Randomly placed feathers by Hurricane Hawks as an obstacle.
+* Feathers: Randomly placed feathers by Hurricane Hawks as an obstacle.
