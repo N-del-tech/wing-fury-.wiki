@@ -123,18 +123,42 @@ Figuring out the right game over text format and positioning:
 
 # Requirements/features Evaluation
 
-*Requirements evaluation:*
+**Requirements evaluation:**
 
-Rain:
-After many struggles of suitably implementing heavy rain into the game, we decided it was best to just leave it for aesthetics wise. The rain was going to be a determiner of the gravity scale of the bird during it's intervals. The plan was that the rain was to help mimic the way real birds tend to use more strength when flying in heavy showers.
+*Rain*
 
-energy food 
+Due to the struggles of implementing heavy rain into the game with it's effects, it will no longer part of submitted outcome. The rain was to be a determiner of the gravity scale of the bird during it's raining intervals. The idea was for the rain to mimic how real birds get effected with rain as they fly (heavy feathers, more energy being used). 
+
+*Energy food*
+
+Energy food is also no longer part of the submitted outcome, there were a few coding issues such as the position of spawn and the interaction with the bird collider, we found that no matter what the food energy food was not affecting the energy bas as we wanted it to (it would not increase when it cam into contact with the bird). 
+
+*Energy bar*
+
+The energy bar however, did work and it would decrease during game play (mimicking the way birds use lots of energy to fly high speeds) but because the energy food would not interact with the bar, we thought best to pivot and use a game timer instead as an opposition attribute.
+
+*Health indicator*
+
+The health indicator has been implemented successfully, just as we wanted, each time the bird collides with the moving poles it loses health. The lost hearts disappear completely each time the bird interacts with the pole indicating that damage has been taken. If all six hearts are lose, the game will start again.
+
+
+Because of this, we decided to stick with just the health bar as this a successful implementation. 
 
 and energy bar
 
+game over  screen crash 
+
  have not been implemented to the current stage of the game. After having difficulties and bumping into a few issues with the coding, we decided it was best to pivot and add in some easier game attributes such as the timer that counts down just how long the player has till the game restarts, if they collect all the egg shards in the time provided they win the game. Implementation of the 
 
-*Feature evaluation:* 
+**Feature evaluation:**
 
-*Progress evaluation:*
+egg shard count
+healthbar 
+moving poles 
+bird
+timer 
+
+**Progress evaluation:**
+
+*Current game status*
 
