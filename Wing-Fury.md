@@ -131,7 +131,7 @@ Due to the struggles of implementing heavy rain into the game with it's effects,
 
 *Energy food*
 
-Energy food is also no longer part of the submitted outcome, there were a few coding issues such as the position of spawn and the interaction with the bird collider, we found that no matter how much the bird would collect the food, the energy bar did not come into affect no matter how many times we tweaked the script (it would not increase when it came into contact with the bird). 
+Energy food is also no longer part of the submitted outcome, there were a few coding issues such as the position of spawn and the interaction with the bird collider, we found that no matter how much the bird would collect the food, the energy bar did not come into affect even though as we tweaked the script as much as we could (it would not increase when it came into contact with the bird). 
 
 *Energy bar*
 
@@ -151,7 +151,7 @@ Due to the system crashing in the last bits of development, the visible game ove
 
 *Game timer*
 
-As a new feature, we have added a time limit to the game for difficulty purposes. This timer is set in the left hand corner of the screen under the health indicator. It counts down from 60 seconds for the player to collect as many egg shards as possible and beat the timer.
+We have added a time limit to the game for difficulty purposes. This timer is set in the left hand corner of the screen under the health indicator. It counts down from 60 seconds for the player to collect as many egg shards as possible and beat the timer. If the player does not collect the maximum egg shards needed to win the game, the game restarts.
 
 
 *moving poles*
