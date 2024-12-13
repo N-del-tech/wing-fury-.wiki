@@ -123,3 +123,18 @@ Figuring out the right game over text format and positioning:
 
 # Requirements/features Evaluation
 
+*Requirements evaluation:*
+
+Rain:
+After many struggles of suitably implementing heavy rain into the game, we decided it was best to just leave it for aesthetics wise. The rain was going to be a determiner of the gravity scale of the bird during it's intervals. The plan was that the rain was to help mimic the way real birds tend to use more strength when flying in heavy showers.
+
+energy food 
+
+and energy bar
+
+ have not been implemented to the current stage of the game. After having difficulties and bumping into a few issues with the coding, we decided it was best to pivot and add in some easier game attributes such as the timer that counts down just how long the player has till the game restarts, if they collect all the egg shards in the time provided they win the game. Implementation of the 
+
+*Feature evaluation:* 
+
+*Progress evaluation:*
+
