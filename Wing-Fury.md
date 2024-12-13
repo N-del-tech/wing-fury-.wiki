@@ -54,8 +54,7 @@ To complete the game, the player must navigate the bird through various pole obs
 
 # Level design ideas
 
-* Due to the influence of the Hurricane Hawks, we wanted the level design to be dark and moody to represent stormy weather. The background is a thunderstorm sky, the poles are dark green to compliment the dimness the sky brings. We wanted to make the bird purple to connotate the emotion fury.
-We also wanted the level design to be simple in respect to the game flappy bird, as it was our base game inspiration.
+* Due to the influence of the Hurricane Hawks, we wanted the level design to be dark and moody to represent stormy weather. The background is a thunderstorm sky, the poles are dark green to compliment the dimness the sky brings. We wanted to make the bird purple to connotate the emotion fury and also keep the level design simple in respect to the game flappy bird, as it was our base game inspiration.
 
 **Level design development**
 
