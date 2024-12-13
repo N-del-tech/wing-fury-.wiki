@@ -123,42 +123,48 @@ Figuring out the right game over text format and positioning:
 
 # Requirements/features Evaluation
 
-**Requirements evaluation:**
+**Requirements and features evaluation:**
 
 *Rain*
 
-Due to the struggles of implementing heavy rain into the game with it's effects, it will no longer part of submitted outcome. The rain was to be a determiner of the gravity scale of the bird during it's raining intervals. The idea was for the rain to mimic how real birds get effected with rain as they fly (heavy feathers, more energy being used). 
+Due to the struggles of implementing heavy rain into the game with it's effects, it will no longer part of the submitted outcome. The rain was to be a determiner of the bird's gravity during it's raining intervals. The idea was for the rain to mimic how real birds get effected with thundery storms as they fly (heavier wings, more energy being used). 
 
 *Energy food*
 
-Energy food is also no longer part of the submitted outcome, there were a few coding issues such as the position of spawn and the interaction with the bird collider, we found that no matter what the food energy food was not affecting the energy bas as we wanted it to (it would not increase when it cam into contact with the bird). 
+Energy food is also no longer part of the submitted outcome, there were a few coding issues such as the position of spawn and the interaction with the bird collider, we found that no matter how much the bird would collect the food, the energy bar did not come into affect no matter how many times we tweaked the script (it would not increase when it came into contact with the bird). 
 
 *Energy bar*
 
-The energy bar however, did work and it would decrease during game play (mimicking the way birds use lots of energy to fly high speeds) but because the energy food would not interact with the bar, we thought best to pivot and use a game timer instead as an opposition attribute.
+The energy bar however, did work and it would decrease during game play (mimicking the way birds use lots of energy to fly high speeds) but because the energy food would not interact with the bar and it increase the energy levels, we thought best to pivot and use a game timer instead as an opposition attribute.
 
 *Health indicator*
 
-The health indicator has been implemented successfully, just as we wanted, each time the bird collides with the moving poles it loses health. The lost hearts disappear completely each time the bird interacts with the pole indicating that damage has been taken. If all six hearts are lose, the game will start again.
+The health indicator has been implemented successfully at the top left corner of the screen, each time the bird collides with the moving poles it loses health. The lost hearts disappear completely each time the bird interacts with the pole, indicating that damage has been taken. If all six hearts are lost, the game will start again and the health will regenerate to its full maximum.
+
+*Egg shards and Egg shard counter*
+
+Implementing the egg shards has not been too entirely successful, though the bird is able to collect the shards and they be removed of the screen. The egg shard counter seems to be having difficulty interacting with the screen and indicating how many shards the player has left to collect. However, the game should stop when the player manages to collect ten shards in the given time limit. 
+
+*Game over screen*
+
+Due to the system crashing in the last bits of development, the visible game over screen will no longer be in the final outcome with the interactable button as it was before. Instead whenever the bird dies or the timer runs out, that's when the game will restart and reset all attributes.
+
+*Game timer*
+
+As a new feature, we have added a time limit to the game for difficulty purposes. This timer is set in the left hand corner of the screen under the health indicator. It counts down from 60 seconds for the player to collect as many egg shards as possible and beat the timer.
 
 
-Because of this, we decided to stick with just the health bar as this a successful implementation. 
+*moving poles*
 
-and energy bar
+Implementing the poles was successful, after making the top and bottom poles a prefab it was not too hard to create a spawn point and a separate script for them to move from the right of the screen to the left. There were multiple testing's to find the right spawn rate and speed to suit the bird's gravity scale and flap strength. Adding colliders to the poles to damage the bird's health to quite some time due to coding issues, but it has made it into the submitted outcome.
 
-game over  screen crash 
+*Sprite designs*
 
- have not been implemented to the current stage of the game. After having difficulties and bumping into a few issues with the coding, we decided it was best to pivot and add in some easier game attributes such as the timer that counts down just how long the player has till the game restarts, if they collect all the egg shards in the time provided they win the game. Implementation of the 
+All sprite designs were quite quick to make, using Pixilart we were able to create our own sprites and bring our vision for the visuals of the game to life in the best way. 
 
-**Feature evaluation:**
-
-egg shard count
-healthbar 
-moving poles 
-bird
-timer 
 
 **Progress evaluation:**
 
 *Current game status*
 
+In the submitted product, it's clear to see that not all features we have planned has been implemented due to coding issues and such. However, the most important requirements for the game objective to be true have fortunately been included. 
